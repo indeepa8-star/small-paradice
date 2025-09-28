@@ -1,0 +1,2 @@
+# small-paradice
+collecting coins
